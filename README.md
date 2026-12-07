@@ -86,9 +86,9 @@ in case Nodejs needs to be removed which has been installed using a tarball, do 
 > su
 > rm -rf /opt/node-v26.14.0-linux-arm64
 
-# move the symlink to another version...
-> ln -s /opt/node-v26.14.0-linux-arm64/bin/node  /usr/bin/node
-> ln -s /opt/node-v26.14.0-linux-arm64/bin/npm  /usr/bin/npm
+# remove the symlinks...
+> rm /usr/bin/node
+> rm /usr/bin/npm
 ```
 
 
