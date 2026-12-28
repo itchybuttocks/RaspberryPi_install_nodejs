@@ -1,23 +1,18 @@
-# HowTo Install Nodejs on RaspberryPi from a tarball
+# HowTo Install NodeJS on RaspberryPi from a tarball
 
-this article shows an easy method to install Nodejs on RaspberryPi-OS from a tarball,
+this article shows an easy method to install NodeJS on RaspberryPi-OS from a tarball,
 instead using a package manager.
 
 
 ## Description
 
-Nodejs which have been installed using a package manager, do propably not have the latest version.
-an update of Nodejs using the package manager does not help either.
-
-this article shows an easy method to install Nodejs from a downloaded tarball.
-
+package manager of operating systems, most probable do not provide the latest version of NodeJS available.
+this article shows an easy method to install and update the latest version of NodeJS on Linux from a downloaded tarball.
 
 ## Getting Started
 
-this installation method has been tested for multiple versions of Nodejs on RaspberryPi-OS and Debian.
-
-all linux commands used in this article are part of the standard installation of RaspberryPi-OS.
-
+this installation method has been tested for multiple versions of NodeJS on RaspberryPi-OS and Debian.
+all Linux commands used in this article are part of the standard installation of RaspberryPi-OS.
 consider to save your precious data to an external media before continuing.
 follow these instructions carefully at your own risk.
 
@@ -36,18 +31,18 @@ next get the current architecture of your RaspberryPi (arm32 or arm64)...
 arm64
 ```
 
-download the appropriate tarball for your architecture from the official website of Nodejs.
+download the appropriate tarball for your architecture from the official website of NodeJS.
 https://nodejs.org
 
-unofficial nigthly builds of Nodejs tarballs can be downloaded here:
+unofficial nigthly builds of NodeJS tarballs can be downloaded here:
 https://unofficial-builds.nodejs.org/download/release
 
 if Nodejs has been installed on your RaspberryPi through the package manager, remove it first!
 
 
-## Installing Nodejs
+## Installing NodeJS
 
-install Nodejs using the downloaded tar-ball:
+install NodeJS using the downloaded tar-ball:
 
 ```
 > su
@@ -74,13 +69,13 @@ v26.14
 > npm -v
 ...
 
-# finally the installation is complete and Nodejs is ready to go...
+# finally the installation is complete and NodeJS is ready to go...
 ```
 
 
-## Removing Nodejs
+## Removing NodeJS
 
-in case Nodejs needs to be removed which has been installed using a tarball, do the following:
+in case NodeJS needs to be removed which has been installed using a tarball, do the following:
 
 ```
 > su
@@ -92,9 +87,9 @@ in case Nodejs needs to be removed which has been installed using a tarball, do 
 ```
 
 
-## Switching to another installed Nodejs version
+## Switching to another installed NodeJS version
 
-to switch to another installed version of Nodejs just relocate the symlinks:
+to switch to another installed version of NodeJS just relocate the symlinks:
 ```
 # move the symlink to another version...
 > ln -s /opt/node-v26.14.0-linux-arm64/bin/node  /usr/bin/node
@@ -103,8 +98,8 @@ to switch to another installed version of Nodejs just relocate the symlinks:
 
 
 advantage of this installation method:
-* multiple versions of Nodejs can be installed on the filesystem.
-* easy switching to another installed Nodejs version without deinstallation.
+* multiple versions of NodeJS can be installed on the filesystem.
+* easy switching to another installed NodeJS version without de-installation.
 * easy installation.
 * easy removal.
 
@@ -114,6 +109,6 @@ advantage of this installation method:
 https://nodejs.org
 
 my inspirations:
-* Nodejs.
+* NodeJS.
 
 
